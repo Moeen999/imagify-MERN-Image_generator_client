@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="background" x1="70" y1="50" x2="1090" y2="610" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ECFEFF"/>
+      <stop offset="1" stop-color="#FFF7ED"/>
+    </linearGradient>
+    <linearGradient id="art" x1="660" y1="150" x2="1040" y2="405" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A5F3FC"/>
+      <stop offset=".48" stop-color="#C4B5FD"/>
+      <stop offset="1" stop-color="#FDBA74"/>
+    </linearGradient>
+    <linearGradient id="leftMountain" x1="760" y1="290" x2="760" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="rightMountain" x1="935" y1="305" x2="935" y2="420" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4338CA"/>
+      <stop offset="1" stop-color="#155E75"/>
+    </linearGradient>
+    <linearGradient id="miniArt" x1="590" y1="415" x2="795" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDE68A"/>
+      <stop offset=".55" stop-color="#FB923C"/>
+      <stop offset="1" stop-color="#C2410C"/>
+    </linearGradient>
+    <filter id="shadow" x="540" y="95" width="650" height="490" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="16"/>
+      <feGaussianBlur stdDeviation="16"/>
+      <feComposite in2="hardAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.12 0 0 0 0 0.2 0 0 0 0 0.3 0 0 0 0.16 0"/>
+      <feBlend in2="BackgroundImageFix" result="effect1_dropShadow"/>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow" result="shape"/>
+    </filter>
+    <clipPath id="mainCard">
+      <rect x="650" y="145" width="450" height="370" rx="28"/>
+    </clipPath>
+    <clipPath id="mainArt">
+      <rect x="670" y="165" width="410" height="260" rx="18"/>
+    </clipPath>
+    <clipPath id="miniCard">
+      <rect x="575" y="395" width="230" height="142" rx="20"/>
+    </clipPath>
+  </defs>
+  <rect width="1200" height="630" fill="url(#background)"/>
+  <circle cx="1120" cy="68" r="180" fill="#FDBA74" fill-opacity=".12"/>
+  <circle cx="80" cy="610" r="230" fill="#67E8F9" fill-opacity=".15"/>
+
+  <g>
+    <rect x="76" y="76" width="54" height="54" rx="17" fill="#2563EB"/>
+    <path d="M92 93h21a4 4 0 0 1 4 4v15a4 4 0 0 1-4 4H92a4 4 0 0 1-4-4V97a4 4 0 0 1 4-4Z" stroke="white" stroke-width="3"/>
+    <circle cx="102.5" cy="104.5" r="5.5" stroke="white" stroke-width="3"/>
+    <circle cx="112" cy="97" r="2" fill="white"/>
+    <text x="146" y="115" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700">Imagify</text>
+  </g>
+
+  <rect x="78" y="190" width="238" height="38" rx="19" fill="white" fill-opacity=".8" stroke="#CBD5E1"/>
+  <circle cx="100" cy="209" r="5" fill="#2563EB"/>
+  <text x="116" y="215" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2">AI IMAGE GENERATOR</text>
+  <text x="76" y="305" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">Turn words into</text>
+  <text x="76" y="378" fill="#2563EB" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700">stunning images.</text>
+  <text x="80" y="433" fill="#475569" font-family="Arial, Helvetica, sans-serif" font-size="23">Describe your vision. Let AI bring it to life.</text>
+  <rect x="78" y="482" width="220" height="54" rx="27" fill="#111827"/>
+  <text x="108" y="517" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700">Create with Imagify</text>
+
+  <g filter="url(#shadow)">
+    <g clip-path="url(#mainCard)">
+      <rect x="650" y="145" width="450" height="370" rx="28" fill="white"/>
+      <g clip-path="url(#mainArt)">
+        <rect x="670" y="165" width="410" height="260" fill="url(#art)"/>
+        <circle cx="985" cy="218" r="38" fill="#FFF7ED" fill-opacity=".95"/>
+        <path d="m670 359 107-112 69 70 68-93 166 171v30H670v-66Z" fill="url(#leftMountain)"/>
+        <path d="m845 343 89-94 43 50 48-57 55 65v118H845V343Z" fill="url(#rightMountain)"/>
+        <path d="m777 247-25 26 19-4 13 9 18-3-25-28Z" fill="#E0F2FE"/>
+        <path d="m934 249-26 28 20-5 13 9 18-3-25-29Z" fill="#E0F2FE"/>
+        <path d="M707 376c68-18 126-11 184 9 57 20 117 18 189-9v49H670v-27c13-9 24-16 37-22Z" fill="#0F766E" fill-opacity=".65"/>
+        <path d="M693 196l4 10 10 4-10 4-4 10-4-10-10-4 10-4 4-10ZM1038 302l3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="white"/>
+      </g>
+      <text x="682" y="467" fill="#111827" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">A world from your imagination</text>
+      <text x="682" y="493" fill="#64748B" font-family="Arial, Helvetica, sans-serif" font-size="15">Made in seconds with AI</text>
+      <circle cx="1050" cy="470" r="19" fill="#EFF6FF"/>
+      <path d="m1050 459 3.4 7.1 7.6 1.1-5.5 5.4 1.3 7.6-6.8-3.6-6.8 3.6 1.3-7.6-5.5-5.4 7.6-1.1 3.4-7.1Z" fill="#2563EB"/>
+    </g>
+  </g>
+
+  <g filter="url(#shadow)">
+    <g clip-path="url(#miniCard)">
+      <rect x="575" y="395" width="230" height="142" rx="20" fill="url(#miniArt)"/>
+      <circle cx="690" cy="450" r="32" fill="#FEF3C7" fill-opacity=".95"/>
+      <path d="M575 495c29-32 54-41 83-23 27 17 51 18 77-3 24-18 46-17 70 5v63H575v-42Z" fill="#9A3412" fill-opacity=".72"/>
+      <path d="M604 496c8-25 19-35 33-38m-4 53c7-23 18-33 32-37m46 24c9-22 20-31 34-34" stroke="#FFF7ED" stroke-opacity=".85" stroke-width="4" stroke-linecap="round"/>
+      <path d="m632 462 8-11 8 9m15 46 8-11 8 9m39-17 8-11 8 9" stroke="#FFF7ED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <g>
+    <rect x="995" y="91" width="137" height="42" rx="21" fill="white" fill-opacity=".9"/>
+    <circle cx="1018" cy="112" r="6" fill="#22C55E"/>
+    <text x="1032" y="118" fill="#334155" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700">AI generated</text>
+  </g>
+</svg>
